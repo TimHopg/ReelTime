@@ -1,0 +1,42 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+_deps/
+*.cmake.stamp
+
+# Compiled artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.gcda
+*.gcno
+
+# IDE / editor
+.vscode/settings.json
+.idea/
+*.user
+*.swp
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / profiling output
+Testing/
+*.log
+*.profraw
+*.profdata
+callgrind.out.*
+perf.data*

@@ -1,0 +1,39 @@
+---
+# ReelTime — code style (LLVM-based)
+Language: Cpp
+BasedOnStyle: LLVM
+Standard: c++20
+
+ColumnLimit: 100
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+AccessModifierOffset: -4
+AlignAfterOpenBracket: Align
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AlwaysBreakTemplateDeclarations: Yes
+BinPackArguments: false
+BinPackParameters: false
+BreakConstructorInitializers: BeforeColon
+ConstructorInitializerIndentWidth: 4
+FixNamespaceComments: true
+IncludeBlocks: Regroup
+NamespaceIndentation: None
+PackConstructorInitializers: NextLine
+PointerAlignment: Left
+SeparateDefinitionBlocks: Always
+SpaceAfterTemplateKeyword: false
+
+IncludeCategories:
+  - Regex: '^<reeltime/'
+    Priority: 1
+  - Regex: '^<catch2/|^<benchmark/'
+    Priority: 2
+  - Regex: '^<.*\.h(pp)?>'
+    Priority: 3
+  - Regex: '^<[^.]+>'
+    Priority: 4
+...
