@@ -1,6 +1,7 @@
 # reeltime::core — event types, timeline, transport
 add_library(reeltime_core
     version.cpp
+    Timeline.cpp
 )
 add_library(reeltime::core ALIAS reeltime_core)
 

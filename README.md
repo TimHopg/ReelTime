@@ -1,6 +1,6 @@
 # ReelTime
 
-[![CI](https://github.com/USERNAME/ReelTime/actions/workflows/ci.yml/badge.svg)](https://github.com/USERNAME/ReelTime/actions/workflows/ci.yml)
+[![CI](https://github.com/TimHopg/ReelTime/actions/workflows/ci.yml/badge.svg)](https://github.com/TimHopg/ReelTime/actions/workflows/ci.yml)
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-blue.svg)
 ![CMake](https://img.shields.io/badge/CMake-3.24%2B-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
@@ -19,7 +19,7 @@ It is built **incrementally**: each phase is a working, tested milestone. See
 It is a focused demonstration of modern C++ and systems engineering:
 
 | Area | Techniques |
-|------|-----------|
+| ---- | ---------- |
 | **Modern C++** | `std::variant`/`std::visit`, concepts, `std::jthread`, RAII, smart pointers, move semantics, templates, lambdas |
 | **Architecture** | interfaces, message passing, queues, clear ownership semantics, decoupled modules |
 | **Systems** | concurrency, lock-free data structures, scheduling, latency, synchronization, backpressure |
@@ -53,7 +53,7 @@ ctest --preset default        # run tests
 ### Presets
 
 | Preset | Build type | Notes |
-|--------|-----------|-------|
+| ------ | ---------- | ----- |
 | `default` | Debug | tests on |
 | `release` | Release | tests + benchmarks |
 | `ci` | RelWithDebInfo | warnings-as-errors |
@@ -63,7 +63,7 @@ ctest --preset default        # run tests
 ### Options
 
 | Option | Default | Description |
-|--------|---------|-------------|
+| ------ | ------- | ----------- |
 | `REELTIME_BUILD_TESTS` | `ON` | Build unit tests |
 | `REELTIME_BUILD_BENCHMARKS` | `OFF` | Build Google Benchmark suites |
 | `REELTIME_BUILD_VIZ` | `OFF` | Build FTXUI terminal UI |
@@ -71,7 +71,7 @@ ctest --preset default        # run tests
 
 ## Project layout
 
-```
+```plaintext
 include/reeltime/   public headers (core, engine, plugins)
 src/                library implementations + app
 tests/              Catch2 unit tests

@@ -3,6 +3,9 @@ include(Catch)
 
 add_executable(reeltime_tests
     sanity_test.cpp
+    core/event_test.cpp
+    core/timeline_test.cpp
+    core/dispatcher_test.cpp
 )
 
 target_link_libraries(reeltime_tests

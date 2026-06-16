@@ -31,7 +31,7 @@ flowchart LR
 | Phase | Theme | Key deliverables | Status |
 |-------|-------|------------------|--------|
 | 0 | Project skeleton | CMake, presets, CI, Catch2, sanity test | ✅ Done |
-| 1 | Core event system | `std::variant` events, `Timeline`, `EventDispatcher` | ⬜ Planned |
+| 1 | Core event system | `std::variant` events, `Timeline`, `EventDispatcher` | ✅ Done |
 | 2 | Scheduling & transport | `Transport` state machine, `Scheduler`, `Clock` | ⬜ Planned |
 | 3 | Concurrency | lock-free `SPSCQueue`, `std::jthread`, atomics | ⬜ Planned |
 | 4 | Plugin architecture | `IProcessor`, `PluginRegistry`, built-in plugins | ⬜ Planned |
@@ -45,7 +45,7 @@ flowchart LR
 - Catch2 v3 via `FetchContent`, sanity test
 - GitHub Actions CI: GCC + Clang (Linux) and MSVC (Windows)
 
-### Phase 1 — Core event system
+### Phase 1 — Core event system ✅
 - `MusicEvent = std::variant<NoteOn, NoteOff, ControlChange, Tempo>`
 - `overload{}` helper for `std::visit`
 - `Timeline` (sorted `TimedEvent`s), `EventDispatcher`
